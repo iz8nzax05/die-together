@@ -1,0 +1,4 @@
+# Die Together - Roguelike Dungeon Crawler
+# Python 3.8+ required
+
+pygame-ce>=2.5.0

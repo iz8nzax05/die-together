@@ -1,0 +1,27 @@
+DIE TOGETHER - DEV NOTES
+========================
+
+IDEAS & THINGS TO ADD
+---------------------
+
+- Lasers that are on timers
+
+- Change the green square to be an exit door on a wall
+
+- real treasure chest pixel art,i could download from somewhere
+
+- better more relistic items in the map and more pixel art made items
+
+- differant room textures on floors or themes for rooms like a real dungen
+
+- a better player its hard to find where you are when you go to the next level
+
+- better enemys maybe skelitons somehow?
+
+- UI polish maybe
+
+- more trap types and wall types
+
+- buttons/ levers that open doors in hall ways?
+
+- torches and lighting? like a dark ish somehow and maybe even dark levels? and the player glows?
